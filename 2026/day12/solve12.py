@@ -65,8 +65,6 @@ def dijkstra(grid, cost):
 		start = ((off[0]+1)*(ROWS//2), (off[1]+1)*(COLS//2))
 		result[idx][idx] = 0
 
-		# Use staggered grids centered on the cell edges
-		# Two grids for horizontal and vertical nodes
 		visited = [[[0]*4 for _ in range(COLS)] for _ in range(ROWS)]
 		dist = [[[None]*4 for _ in range(COLS)] for _ in range(ROWS)]
 		dist[start[0]][start[1]][idx] = 0
